@@ -44,7 +44,7 @@ This user will use the blockchain to analyse his own transactions, coming in and
 ---
 
 ## Goldman Sachs
-![](https://static.notion-static.com/6141489023ec4adfa63ddc6115636c45/Untitled)
+![](http://i.imgur.com/YiOiQe5.jpg)
 
 Exchange.
 
@@ -62,8 +62,7 @@ This user is interested in blockchain data storage technology, and wants to use 
 ---
 
 ## Warren Buffett
-![](https://static.notion-static.com/3c53feac59bf4eb1aec0b9e33d38c114/Untitled)
-
+![](http://i.imgur.com/ggjKDgm.jpg)
 Investor.
 
 This user is a large stakeholder in Nebulous Labs. He will periodically check the network to get some general stats, like the current network usage, number of hosts, total storage available. This user will mainly use tools that can track the network's growth, in terms of the coin price, as well as the network throughput.
