@@ -4,7 +4,7 @@
 
 Sia leverages the capacity of blockchain technology to enable distributed networks to reach consensus in a secure and trustless way. Cryptographically secured smart contracts ensure the encryption and transfer of data with no possibility for a third party to interfere in any way.
 
-In order to purchase storage on the Sia network, SiaCoins must be first acquired into the renter's wallet. This is a tedious process (at least for now), which involves opening an exchange account or using an instant services like ShapeShiftr in order to acquire SiaCoins into one's wallet.
+In order to purchase storage on the Sia network, SiaCoins must be first acquired into the renter's wallet. This is a tedious process (at least for now), which involves opening an exchange account or using instant services like ShapeShiftr in order to acquire SiaCoins into one's wallet.
 
 ## Problem
 
