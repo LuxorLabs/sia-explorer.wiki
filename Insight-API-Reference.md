@@ -49,7 +49,6 @@ Here are the main routes from the insight bitcoin api that we can learn from:
 
 ## Status route
 ```javascript
-  var status = new StatusController(this.node);
   app.get('/status', this.cacheShort(), status.show.bind(status));
   app.get('/sync', this.cacheShort(), status.sync.bind(status));
   app.get('/peer', this.cacheShort(), status.peer.bind(status));
